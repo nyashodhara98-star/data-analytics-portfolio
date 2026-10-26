@@ -1,0 +1,34 @@
+# Coffee Shop Sales Analysis
+
+## 1. Project Overview
+This project analyses coffee shop sales data to understand sales performance, product popularity, and revenue contribution.
+
+## 2. Objectives
+- Identify the best-selling coffee products.
+- Compare product revenue and quantities sold.
+- Analyse product-wise revenue contribution.
+- Identify useful sales trends to support business decisions.
+
+## 3. Tools Used
+- Microsoft Excel
+- PivotTables
+- Charts and data summaries
+
+## 4. Analysis Performed
+- Organised and analysed coffee shop sales data in Excel.
+- Created PivotTables to summarise product sales and revenue.
+- Compared quantities sold and revenue across products.
+- Calculated revenue per unit and percentage contribution to total revenue.
+- Created charts and summary tables to communicate findings.
+
+## 5. Key Findings
+- Barista Espresso generated 91,406.20 in revenue, with 24,943 units sold.
+- Brewed Chai Tea recorded 17,183 in the product count analysis and revenue of 77,081.95.
+- Revenue per unit varied across products, highlighting differences in sales value.
+- Product-level comparisons helped identify important contributors to overall sales.
+
+## 6. Conclusion
+This project demonstrates the use of Excel PivotTables, calculations, charts, and summary tables to analyse retail sales data and communicate business insights.
+
+## 7. Project Files
+The project folder contains the Excel workbook used for the analysis and its supporting documentation.
