@@ -1,0 +1,88 @@
+# E-commerce Sales & Delivery Analysis
+
+## Project Overview
+An Excel-based data analytics project focused on analysing e-commerce sales, revenue, product performance, sales channels and delivery outcomes using a small business order dataset.
+
+The project demonstrates practical data cleaning, data analysis, Excel formulas, Pivot Tables and dashboard creation.
+
+## Project Objectives
+- Analyse overall sales and revenue performance.
+- Identify top-performing cities and products.
+- Compare sales channel performance.
+- Evaluate delivery success and return rates.
+- Generate actionable business recommendations.
+
+## Dataset Description
+- **Period:** September
+- **Total Orders:** 24
+- **Delivered Orders:** 22
+- **Returned Orders:** 2
+
+The dataset includes order ID, date, city, sales channel, product, quantity, unit price, order status and revenue.
+
+## Tools Used
+- Microsoft Excel
+- Excel Formulas
+- Pivot Tables
+- Pivot Charts
+- Excel Dashboard
+
+## Data Cleaning & Preparation
+- Identified and removed duplicate records.
+- Standardised city names.
+- Checked data consistency.
+- Calculated revenue.
+- Prepared additional columns for business analysis.
+
+## Analysis Performed
+1. Overall Business Performance
+2. City-wise Sales Analysis
+3. Product-wise Performance
+4. Sales Channel Analysis
+5. Daily Revenue Analysis
+6. Delivery and Return Analysis
+
+## Key Findings
+
+| Metric | Result |
+|---|---:|
+| Total Revenue | ₹39,729 |
+| Total Orders | 24 |
+| Delivered Orders | 22 |
+| Returned Orders | 2 |
+| Delivery Success Rate | 91.67% |
+| Return Rate | 8.33% |
+| Average Order Value | ₹1,655.38 |
+
+### Business Insights
+- Delhi generated the highest revenue.
+- Block print-bed was the highest revenue-generating product.
+- WhatsApp generated the highest overall revenue.
+- Pune recorded the highest return rate.
+- Day 14 recorded the highest daily revenue.
+
+## Business Recommendations
+- Focus on high-performing cities and explore expansion opportunities.
+- Prioritise products with strong sales performance.
+- Strengthen high-performing sales channels.
+- Investigate product and delivery-related returns.
+- Explore product bundles and cross-selling to improve revenue.
+
+## Project Limitations
+- Limited dataset of 24 orders.
+- Analysis covers only one month.
+- Limited customer-level information.
+- Findings may not represent long-term business trends.
+
+## Project Files
+- `E-commerce_Analysis.xlsx` – Complete Excel project containing data, analysis and dashboard.
+
+## Conclusion
+This project demonstrates how Microsoft Excel can be used to transform raw e-commerce order data into meaningful business insights.
+
+It highlights practical applications of data cleaning, exploratory analysis, business performance measurement and data visualisation.
+
+---
+
+**Project Category:** Data Analytics  
+**Tool:** Microsoft Excel
