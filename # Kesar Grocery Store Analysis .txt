@@ -1,0 +1,48 @@
+# Kesar Grocery Store Analysis | Power BI
+
+## Project Overview
+An interactive Power BI project analysing grocery store sales performance across products, stores, cities and regions.
+
+## Tools Used
+- Microsoft Power BI Desktop
+- Power Query
+- DAX
+
+## Dashboard Pages
+
+### 1. Executive Overview
+- Total Revenue
+- Total Units Sold
+- Total Products Sold
+- Total Stores
+- Average Selling Price
+- Monthly revenue trends
+- Quarterly revenue contribution
+- Category-wise and city-wise revenue
+
+### 2. Product Analysis
+- Product revenue ranking
+- Product revenue contribution
+- Category-wise revenue
+- Category-wise units sold
+- Product revenue vs. sales volume
+
+### 3. Store Analysis
+- Store-wise revenue
+- City-wise revenue
+- Region-wise revenue contribution
+- Store performance overview
+
+## Key Features
+- Interactive date and category filters
+- Product, city and region slicers
+- DAX-based measures
+- Interactive charts and KPI cards
+
+## Project File
+`Kesar_Grocery_Analysis.pbix`
+
+Open the file using Microsoft Power BI Desktop to explore the report.
+
+## Note
+This repository contains the Power BI project file. The report uses a relational data model connecting Sales, Products, Stores and Dates tables.
